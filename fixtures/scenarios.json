@@ -1,0 +1,11 @@
+{
+  "base": {"fleet_size": 60, "availability": 0.85, "charge_hours_per_vehicle": 3, "turnaround_hours": 2,
+    "growth": 0, "kwh_per_service_hour": 12, "charging_efficiency": 0.9,
+    "charger_kw": 80, "charging_window_hours": 10, "charger_utilization": 0.75,
+    "trips_per_service_hour": 2, "support_minutes_per_trip": 2,
+    "maintenance_minutes_per_vehicle": 12, "shift_hours": 8, "productive_fraction": 0.8,
+    "staff_hourly_cost": 32, "energy_cost_per_kwh": 0.22, "fleet_cost_per_vehicle_day": 90},
+  "scenarios": {"base": {}, "market_growth": {"growth": 0.3},
+    "maintenance_pressure": {"availability": 0.6, "maintenance_minutes_per_vehicle": 25},
+    "faster_charging": {"charger_kw": 150, "charge_hours_per_vehicle": 2}}
+}
